@@ -19,13 +19,14 @@ logging.basicConfig(format='%(asctime)s - %(name)s - %(levelname)s - %(message)s
 
 ASCII_BANNER = """
 ```
-███████╗██████╗ ██╗██████╗ ██████╗      ██████╗ ███████╗
-██╔════╝██╔══██╗██║██╔══██╗╚════██╗    ██╔═══██╗██╔════╝
-███████╗██████╔╝██║██║  ██║ █████╔╝    ██║   ██║███████╗
-╚════██║██╔═══╝ ██║██║  ██║ ╚═══██╗    ██║   ██║╚════██║
-███████║██║     ██║██████╔╝██████╔╝    ╚██████╔╝███████║
-╚══════╝╚═╝     ╚═╝╚═════╝ ╚═════╝      ╚═════╝ ╚══════╝
-      [ SYSTEM ADMINISTRATOR: @spid_3r ]
+██████╗ ██╗██████╗ ██╗███╗   ██╗ ██████╗ 
+██╔══██╗██║██╔══██╗██║████╗  ██║██╔═══██╗
+██████╔╝██║██████╔╝██║██╔██╗ ██║██║   ██║
+██╔═══╝ ██║██╔═══╝ ██║██║╚██╗██║██║   ██║
+██║     ██║██║     ██║██║ ╚████║╚██████╔╝
+╚═╝     ╚═╝╚═╝     ╚═╝╚═╝  ╚═══╝ ╚═════╝ 
+                                         
+      [ SYSTEM ADMINISTRATOR: @pipino ]
 ```
 """
 
@@ -43,7 +44,7 @@ async def start(update: Update, context: ContextTypes.DEFAULT_TYPE):
         [InlineKeyboardButton("⚙️ System Info", callback_data="menu_sysinfo")]
     ]
     reply_markup = InlineKeyboardMarkup(keyboard)
-    msg_text = f"{ASCII_BANNER}\nWelcome to **SPID3R-OS v1.0**\nThe ultimate hacker terminal for bot hosting.\n\nSelect a module to begin:"
+    msg_text = f"{ASCII_BANNER}\nWelcome to **PIPINO v1.0**\nThe ultimate hacker terminal for bot hosting.\n\nSelect a module to begin:"
     if update.message:
         await update.message.reply_text(msg_text, reply_markup=reply_markup, parse_mode='Markdown')
     else:
