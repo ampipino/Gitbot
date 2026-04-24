@@ -13,7 +13,7 @@ from github_manager import GitHubManager
 from dotenv import load_dotenv
 
 load_dotenv()
-TOKEN = os.getenv("TELEGRAM_BOT_TOKEN")
+TOKEN = os.getenv("8684863096:AAGFSkHFda_uHZscY0Jr9xy_F1OblmX3Wns")
 
 logging.basicConfig(format='%(asctime)s - %(name)s - %(levelname)s - %(message)s', level=logging.INFO)
 
