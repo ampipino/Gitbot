@@ -1,6 +1,6 @@
-# SPID3R-OS v1.0: The Ultimate Hacker Terminal
+# PIPINO v1.0: The Ultimate Hacker Terminal
 
-Created by **@spid_3r**, this is an "out of this world" Telegram bot hosting platform that combines a professional hacker aesthetic with deep GitHub integration and real-time resource monitoring.
+Created by **@pipin_o**, this is an "out of this world" Telegram bot hosting platform that combines a professional hacker aesthetic with deep GitHub integration and real-time resource monitoring.
 
 ## 🚀 Features
 - **Hacker Terminal UI**: ASCII art banners, monospace system logs, and dynamic progress bars.
@@ -44,5 +44,5 @@ Created by **@spid_3r**, this is an "out of this world" Telegram bot hosting pla
 - All other functions are handled via **interactive buttons** for a seamless terminal experience.
 
 ---
-**ADMINISTRATOR**: @spid_3r
-**SYSTEM**: SPID3R-OS v1.0
+**ADMINISTRATOR**: @pipin_o
+**SYSTEM**: Pipino v1.0
